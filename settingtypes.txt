@@ -1,0 +1,31 @@
+# Probability that there are auroras on a given night (0 to 1).
+aurora_chance (Probability per night) float 0.6 0 1
+
+# Show auroras only in cold biomes.
+aurora_only_cold (Only in cold biomes) bool true
+
+# Maximum biome temperature at which auroras appear (0 = icy, 100 = desert).
+aurora_heat_max (Maximum temperature) int 35 0 100
+
+# Density of the light curtains. Higher = more magnificent, but more network load.
+aurora_density (Density) float 1.0 0.1 3.0
+
+# Horizontal distance of the light band to the north (nodes).
+aurora_distance (Distance to the north) int 55 15 150
+
+# Height of the lower edge above the player (nodes).
+aurora_height (Height of lower edge above player) int 30 5 150
+
+
+# Height of the light curtain (nodes).
+aurora_curtain_height (Curtain height) float 34 10 100
+
+# Brightness of the curtain.
+aurora_brightness (Brightness) float 1.0 0.2 3.0
+
+# Additive glow instead of normal blending. Depending on the graphics settings
+# (bloom, automatic exposure), this can cause severe overexposure.
+aurora_additive (Additive glow) bool false
+
+# How strongly the colours change along the band and over the night (0 = constant).
+aurora_color_variation (Colour variety) float 1.0 0 2
